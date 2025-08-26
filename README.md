@@ -31,4 +31,4 @@ Author: Caroline Mildred Gomes
 Course: CS50 Harvard University (edX)
 
 
-Correctly identifies ties and multiple rounds.
+
